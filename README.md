@@ -2,6 +2,14 @@
 
 I am a software developer who believes that writing code is only half the job. The other half is testing it, validating it, and making sure it works as expected before pushing.
 
+## Featured Project: Caromex
+
+[![Caromex, a free 3D browser shooter](https://caromex.vercel.app/share.jpg)](https://caromex.vercel.app/)
+
+I made **[Caromex](https://caromex.vercel.app/)**, a free 3D multiplayer shooter you play in your browser. You and your bullets bounce off every wall, and the last one standing wins. Play against bots or with friends, up to 4 players in a room with voice chat.
+
+**[Play Caromex](https://caromex.vercel.app/)** · [About the game](https://caromex.vercel.app/about.html)
+
 ## Carrer
 - Frontend (my first career path)
 - Backend (my second career path)
