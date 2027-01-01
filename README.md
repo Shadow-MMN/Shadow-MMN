@@ -14,7 +14,7 @@ I made **[Caromex](https://caromex.vercel.app/)**, a free 3D multiplayer shooter
 - Frontend (my first career path)
 - Backend (my second career path)
 - Smart Contract (Currently learning)
-- Game dev (will learn in the future)
+- Game dev (made [Caromex](https://caromex.vercel.app/))
 
 *Open to work remotely in any country*
 
